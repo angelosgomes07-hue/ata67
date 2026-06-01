@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de Produto</title>
+    <style>
+        #card-preview {
+            width: 150px;
+            height: 150px;
+            border: 2px solid #ccc;
+            margin-top: 10px;
+            cursor: context-menu; /* Indica que tem menu ao clicar direito */
+        }
+        .status {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .ativo {
+            color: green;
+        }
+        .inativo {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="controles">
+        <input type="text" id="in-nome" placeholder="Nome do produto">
+        <input type="color" id="in-cor" value="#ff0000">
+    </div>
+
+    <div id="display-produtos">
+        <h2 id="card-nome">Nome do Produto</h2>
+        <div id="card-preview"></div>
+        
+        <p class="status">Modo de Edição: 
+            <span id="status-modo">DESATIVADO</span>
+        </p>
+    </div>
+
+    <script src="/Script/Index.js"></script>
+</body>
+</html>
